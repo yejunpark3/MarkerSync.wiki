@@ -7,4 +7,4 @@ SSK 모델 제작시 적용
 예시: `Selectable_Missile_Turret, Selectable_Hull_Armor`
 
 # 3. 동작
-... 자동으로 UI에서 해동 오브젝트 시각화 온/오프 기능 구현  
+todo 자동으로 UI에서 해동 오브젝트 시각화 온/오프 기능 구현  
