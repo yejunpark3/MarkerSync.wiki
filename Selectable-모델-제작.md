@@ -7,7 +7,7 @@
 * 예시: `Selectable_Missile_Turret, Selectable_Hull_Armor`
 
 # 3. 동작
-<img width="1609" height="901" alt="스크린샷 2026-02-11 오후 9 46 56" src="https://github.com/user-attachments/assets/f34c11a1-3f2c-4478-a4be-87ae95adf987" />
+<img width="160" height="90" alt="스크린샷 2026-02-11 오후 9 46 56" src="https://github.com/user-attachments/assets/f34c11a1-3f2c-4478-a4be-87ae95adf987" />
 
 
 https://github.com/user-attachments/assets/590ddcd6-8603-48fc-8338-72614faef626
