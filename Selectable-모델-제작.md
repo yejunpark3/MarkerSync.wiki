@@ -1,6 +1,6 @@
 # 1. 현황
-Selectable_ 접두사 방식 
-SSK 모델 제작시 적용
+* Selectable_ 접두사 방식
+* SSK 모델 제작시 적용
 
 # 2. 모델 네이밍 규칙
 가시성 제어 대상: Selectable_ 접두사 필수
