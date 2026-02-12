@@ -43,7 +43,10 @@ selectable_Hull_Armor          // 대소문자 오류 (S 대문자 필수)
 
 ### 시각적 데모
 
-<img src="https://github.com/user-attachments/assets/f34c11a1-3f2c-4478-a4be-87ae95adf987" width="800" alt="Selectable 컴포넌트 선택 UI">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/4465b0a8-796d-48e4-a33d-6f1247c8d236" />
+
+<img width="535" height="166" alt="image" src="https://github.com/user-attachments/assets/62513617-8ddc-4d7d-a4d5-b9417cfdd769" />
+
 
 ### 동작 영상
 
@@ -57,38 +60,7 @@ https://github.com/user-attachments/assets/590ddcd6-8603-48fc-8338-72614faef626
 4. **실시간 반영**: 변경사항 즉시 적용 (애니메이션 없음)
 
 
-## 4. 구현 상세
-
-### 시스템 구조
-
-```
-K2 전차 모델
-├── Selectable_Missile_Turret     → UI 토글 생성 ✅
-├── Selectable_Hull_Armor          → UI 토글 생성 ✅
-├── Selectable_Engine_Block        → UI 토글 생성 ✅
-├── Base_Frame                     → 제외 (접두사 없음)
-└── Internal_Wiring                → 제외 (접두사 없음)
-```
-
-### 처리 흐름
-
-```
-1. 앱 시작
-   ↓
-2. Entity 트리 순회
-   ↓
-3. "Selectable_" 접두사 검사
-   ↓
-4. 매칭되는 Entity를 배열에 저장
-   ↓
-5. UI 리스트 동적 생성
-   ↓
-6. 사용자 토글 입력 대기
-   ↓
-7. isEnabled 프로퍼티 제어
-```
-
-## 5. 모델 제작 가이드
+## 4. 모델 제작 가이드
 
 ### SSK 팀 체크리스트
 
