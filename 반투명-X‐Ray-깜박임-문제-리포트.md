@@ -32,62 +32,14 @@
 
 ## 애플 공식 문서
 
-### 렌더링 정렬 구조적 한계 관련
+렌더링 정렬 구조적 한계 관련
 
 * [Transparency Not Rendered Properly — Apple Developer Forums](https://developer.apple.com/forums/thread/749835)
 다중 반투명 메시 겹침 시 RealityKit이 일부 오브젝트 렌더를 건너뛰는 Depth sorting 버그를 Apple 엔지니어가 공식 인지한 포럼 스레드. "Blocking issue"로 보고됨
 * [sceneUnderstanding occlusion / Transparent blending — Apple Developer Forums](https://developer.apple.com/forums/thread/764018)
 반투명 오브젝트 간 블렌딩 결과가 플랫폼 버전(visionOS 2, iOS 18)에 따라 달라지며, 일부 동작은 의도적 변경임을 Apple이 공식 확인한 스레드
 
-### CustomMaterial + Metal Shader 사용 불가 관련
-
-* [Modifying RealityKit rendering using custom materials — Apple Developer Documentation](https://developer.apple.com/documentation/realitykit/modifying-realitykit-rendering-using-custom-materials)
-Metal shader 함수를 통한 커스텀 렌더링 효과 작성 방법 공식 문서. visionOS에서는 RealityKit/RealityKit.h 부재로 이 방식이 적용 불가함을 #24 이슈에서 확인
-* [ShaderGraphMaterial — Apple Developer Documentation](https://developer.apple.com/documentation/realitykit/shadergraphmaterial)
-visionOS에서 CustomMaterial 대신 사용해야 하는 공식 대안 머티리얼. Reality Composer Pro의 Shader Graph 에디터 또는 MaterialX 파일 기반으로 동작
-* [Explore materials in Reality Composer Pro — WWDC23](https://developer.apple.com/videos/play/wwdc2023/10202/)
-visionOS에서 CustomMaterial(Metal) 대신 ShaderGraphMaterial을 도입한 배경과 구조 설명. "visionOS won't allow custom shaders"를 Apple이 공식 확인
-
-
-# Vision Pro 투명 객체 렌더링 이슈 보고서
-
-## 1. 현상 개요
-
-**문제**: Apple Vision Pro에서 투명 객체 표시 시 카메라 각도별 깜빡임 현상 발생  
-**영향**: K2 전차 X-Ray 모드에서 내부 부품 가시성 불안정
-
-
-## 2. 공식 확인 사항
-
-### Apple 포럼 다수 보고 (2021년~현재)
-
-### WWDC 세션 "알려진 제약사항" 명시
-
-### 추가 참고 자료
-
-
-## 3. 해결 방안
-
-### 대체 시각 효과 제안
-
-**옵션 1: 빗금 패턴 (Hatching)**
-- 외피에 사선 텍스처 적용
-- 내부 구조 명확히 표시
-- 깜빡임 없음
-
-**옵션 2: 와이어프레임 (Wireframe)**
-- 외피를 선 구조로 표시
-- 내부 완전 노출
-- 안정적 렌더링
-
-## 4. 결론
-
-**현황**: Apple 플랫폼의 구조적 제약사항 - 현재 완벽한 해결 불가  
-**업계 표준**: 대체 시각 효과 우회 방법 채택  
-**권장**: 옵션 1(빗금) 또는 옵션 2(와이어프레임) 적용
-
----
-
+## 테스트 
 
 https://github.com/user-attachments/assets/4356550e-a949-4138-a584-33de1638e9b2
 
