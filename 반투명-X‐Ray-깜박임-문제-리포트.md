@@ -34,8 +34,6 @@
 
 ### 렌더링 정렬 구조적 한계 관련
 
-* [Explore rendering for spatial computing — WWDC23](https://developer.apple.com/videos/play/wwdc2023/10095/)
-RealityKit의 ShaderGraphMaterial 소개 및 opacity 처리 방식, opacity 맵 mipmap을 통한 깜박임 완화 권고. 반투명 오브젝트의 깜박임 현상과 완화 방법을 공식적으로 다룸
 * [Transparency Not Rendered Properly — Apple Developer Forums](https://developer.apple.com/forums/thread/749835)
 다중 반투명 메시 겹침 시 RealityKit이 일부 오브젝트 렌더를 건너뛰는 Depth sorting 버그를 Apple 엔지니어가 공식 인지한 포럼 스레드. "Blocking issue"로 보고됨
 * [sceneUnderstanding occlusion / Transparent blending — Apple Developer Forums](https://developer.apple.com/forums/thread/764018)
